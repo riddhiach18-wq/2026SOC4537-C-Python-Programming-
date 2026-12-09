@@ -1,0 +1,7 @@
+Enter an integer: 50
+Value of variable: 50
+Value through pointer: 50
+Value through double pointer: 50
+Address of variable: 000000A1F2BFF8
+Address stored in pointer: 000000A1F2BFF8
+Address stored in double pointer: 000000A1F2BFE8
